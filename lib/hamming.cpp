@@ -1,5 +1,7 @@
 #include"hamming.h"
-#include <iostream>
+#include<vector>
+#include<cstdint>
+
 int CountCheckBits(int inform_bits){
     int check_bits=0;
     while((1<<check_bits)<inform_bits+1+check_bits){

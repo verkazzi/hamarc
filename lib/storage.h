@@ -1,6 +1,7 @@
 #pragma once
 
-#include<fstream>
+#include<cstdint>
+#include<cstddef>
 #include<string>
 #include<vector>
 const size_t kMaxBlockSize=4096;

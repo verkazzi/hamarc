@@ -1,7 +1,8 @@
-#include "core_logic.h"
-#include "storage.h"
-#include <filesystem>
-#include <iostream>
+#include"core_logic.h"
+#include"storage.h"
+#include<filesystem>
+#include<iostream>
+#include<fstream>
 
 bool IsGoodBlockSize(size_t block_size) {
     return block_size>=1 && block_size<=kMaxBlockSize;

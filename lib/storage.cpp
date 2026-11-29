@@ -1,6 +1,10 @@
 #include"storage.h"
 #include"hamming.h"
-
+#include<vector>
+#include<fstream>
+#include<cstdint>
+#include<ios>
+#include<cstddef>
 const char kSigna[4]={'H','A','F','1'};
 
 bool WriteByte(std::ofstream& out,uint8_t byte){

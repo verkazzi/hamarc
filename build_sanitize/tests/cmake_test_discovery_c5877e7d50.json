@@ -1,0 +1,173 @@
+{
+  "tests": 31,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "HamArcCLI",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "CreateAndExtractAndCompare",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_archiver.cpp",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "name": "HammingTest",
+      "tests": 30,
+      "testsuite": [
+        {
+          "name": "CountCheckBitsTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 6
+        },
+        {
+          "name": "SizeBlockTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 16
+        },
+        {
+          "name": "PlaceForCheckTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 22
+        },
+        {
+          "name": "PlaceInformBitsTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 36
+        },
+        {
+          "name": "PlaceCheckBitsTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 43
+        },
+        {
+          "name": "LastBitTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 52
+        },
+        {
+          "name": "SyndromeTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 65
+        },
+        {
+          "name": "LastBitCheckTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 75
+        },
+        {
+          "name": "CorrectTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 89
+        },
+        {
+          "name": "ExtractInformBitsTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 98
+        },
+        {
+          "name": "EncodeTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 105
+        },
+        {
+          "name": "CorrectMistakeNoMistakes",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 112
+        },
+        {
+          "name": "CorrectMistakeOneMistake",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 120
+        },
+        {
+          "name": "CorrectMistakeLastBit",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 130
+        },
+        {
+          "name": "CorrectMistakeTwoMistakes",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 140
+        },
+        {
+          "name": "CorrectMistakeAllPositions",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 149
+        },
+        {
+          "name": "CorrectMistakeAllDoubleMistakes",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 161
+        },
+        {
+          "name": "DecodeTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 176
+        },
+        {
+          "name": "DecodeOneMistake",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 183
+        },
+        {
+          "name": "DecodeTwoMistakes",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 192
+        },
+        {
+          "name": "BytesToBitsTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 201
+        },
+        {
+          "name": "BitsToBytesTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 208
+        },
+        {
+          "name": "BitsToBytesNotFullByte",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 215
+        },
+        {
+          "name": "EncodeBytesTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 222
+        },
+        {
+          "name": "DecodeBytesTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 229
+        },
+        {
+          "name": "DecodeBytesOneMistake",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 238
+        },
+        {
+          "name": "DecodeBytesTwoMistakes",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 249
+        },
+        {
+          "name": "DecodeBytesWrongSize",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 260
+        },
+        {
+          "name": "CountBlockBytesTest",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 268
+        },
+        {
+          "name": "EncodeAndDecodeBytes",
+          "file": "\/home\/verona\/labwork4-verkazzi\/tests\/test_hamming.cpp",
+          "line": 275
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,19 @@ FetchContent_MakeAvailable(googletest)
 add_executable(
     hamarc_tests
     test_archiver.cpp
+    test_hamming.cpp
+    test_storage.cpp
+    test_parser.cpp
+    test_core_logic.cpp
+    ${CMAKE_SOURCE_DIR}/lib/hamming.cpp
+    ${CMAKE_SOURCE_DIR}/lib/storage.cpp
+    ${CMAKE_SOURCE_DIR}/lib/parser.cpp
+    ${CMAKE_SOURCE_DIR}/lib/core_logic.cpp
+)
+target_include_directories(
+    hamarc_tests
+    PRIVATE
+        ${CMAKE_SOURCE_DIR}/lib
 )
 
 add_dependencies(hamarc_tests hamarc)

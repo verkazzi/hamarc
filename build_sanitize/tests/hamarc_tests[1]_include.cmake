@@ -1,0 +1,5 @@
+if(EXISTS "/home/verona/labwork4-verkazzi/build_sanitize/tests/hamarc_tests[1]_tests.cmake")
+  include("/home/verona/labwork4-verkazzi/build_sanitize/tests/hamarc_tests[1]_tests.cmake")
+else()
+  add_test(hamarc_tests_NOT_BUILT hamarc_tests_NOT_BUILT)
+endif()

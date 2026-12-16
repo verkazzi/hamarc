@@ -52,6 +52,7 @@ void LastBit(std::vector<uint8_t>& block,int size_block){
         p=p^block[i-1];
     }
     block[size_block-1]=p;
+    
 }
 int Syndrome(const std::vector<uint8_t>& block,int size_block){
     int s=0; 
